@@ -42,3 +42,21 @@ Mountains:
 Lakes: fish, garbage
 
 Dungeons: beasts, monsters, brigands
+
+# Quests
+
+Simple fetch/kill quests for items/mobs that you can access.
+
+# Stats
+
+STR: affects how fast you kill mobs, some harvest types, inventory size
+
+CON: affects how fast you kill mobs, max hp
+
+INT: affects crafting speed for kitchen, science, maybe others
+
+WIS: affects max mp
+
+DEX: affects traveling speed, jeweler efficiency
+
+CHA: affects gold earned from item sales, quests
