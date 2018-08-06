@@ -1,0 +1,1 @@
+The next generation in zero player games. Inspired by Progress Quest.
