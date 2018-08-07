@@ -12,3 +12,15 @@ Locations:
 - Dungeons
 - Plains
 - Mountains
+
+```json
+{
+  "resources": {
+    "limonite": {
+      "name": "hunk of %s",
+      "msg": "harvesting a chunk of ferrous rock",
+      "level": 1
+    }
+  }
+}
+```
