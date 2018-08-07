@@ -12,6 +12,7 @@ Locations:
 - Dungeons
 - Plains
 - Mountains
+- Town (gather random shit)
 
 ```json
 {
