@@ -25,3 +25,20 @@ Locations:
   }
 }
 ```
+
+# Acts?
+
+Since this is an _open world adventure_, the story is freeform! Instead you are just grinding out gold for a list of stuff to buy.
+
+- 100G: stick of gum
+- 200G: shirt button
+- 400G: tattered glove
+- 700G: shampoo sample
+- 1100G: corn flakes
+- 1600G: 2016 playboy calendar
+- 2200G: cheap screwdriver
+- 2900G
+- 3700G
+- 4600G
+- 5600G
+- etc
