@@ -28,7 +28,7 @@ Locations:
 
 # Acts?
 
-Since this is an _open world adventure_, the story is freeform! Instead you are just grinding out gold for a list of stuff to buy.
+Since this is an _open world adventure_, the story is freeform! Instead you are just grinding out gold for a list of stuff to buy. Either that, or make an upgrade system which can be automatic or manual.
 
 - 100G: stick of gum
 - 200G: shirt button
