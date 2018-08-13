@@ -67,4 +67,4 @@ Hunting: kill things, sell drops
 
 Mining: mine minerals/ores/gems, sell them
 
-Science: invent random things, sell patents
+Science: invent random things, sell patents. take stuff from Gathering drop list and add random prefixes?
