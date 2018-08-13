@@ -13,6 +13,7 @@ Locations:
 - Plains
 - Mountains
 - Town (gather random shit)
+- The higher your carry capacity, the farther out you can go
 
 ```json
 {
