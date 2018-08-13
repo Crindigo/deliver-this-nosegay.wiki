@@ -47,10 +47,10 @@ Since this is an _open world adventure_, the story is freeform! Instead you are 
 
 Stat growth will be weighted random based on the initial chosen stats so they all keep similar ratios. The speed multiplier will probably be logarithmic, so the bonus slows down as level-ups slow down.
 
-- STR: mining, hunting speed
-- END: hunting speed, carry capacity
-- INT: gathering speed
-- DEX: mining, fishing speed
+- STR: hunting, gathering speed
+- END: mining speed, carry capacity
+- INT: cooking, science speed
+- DEX: crafting, fishing speed
 - CHA: sell price modifier
 
 # Skills
