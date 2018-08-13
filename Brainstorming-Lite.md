@@ -52,3 +52,19 @@ Stat growth will be weighted random based on the initial chosen stats so they al
 - INT: gathering speed
 - DEX: mining, fishing speed
 - CHA: sell price modifier
+
+# Skills
+
+Cooking: make random recipes, sell them
+
+Crafting: craft random unique items, sell them
+
+Fishing: get fish, sell them
+
+Gathering: gather random stuff, sell them
+
+Hunting: kill things, sell drops
+
+Mining: mine minerals/ores/gems, sell them
+
+Science: invent random things, sell patents
